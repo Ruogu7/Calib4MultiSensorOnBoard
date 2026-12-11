@@ -1,0 +1,261 @@
+{
+  "timing": {
+    "imu": {
+      "count": 12001,
+      "median_period_s": 0.0050001139999977795,
+      "rate_hz": 199.99544010405444,
+      "max_gap_s": 0.005000115000001415,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "gnss": {
+      "count": 599,
+      "median_period_s": 0.09999990500000067,
+      "rate_hz": 10.000009500008959,
+      "max_gap_s": 0.1000001430000026,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_front_narrow": {
+      "count": 300,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_front_wide": {
+      "count": 299,
+      "median_period_s": 0.2000000470000014,
+      "rate_hz": 4.999998825000241,
+      "max_gap_s": 0.20000004800000148,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_front_left": {
+      "count": 300,
+      "median_period_s": 0.2000000470000005,
+      "rate_hz": 4.999998825000263,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_front_right": {
+      "count": 299,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.20000004800000148,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_rear": {
+      "count": 300,
+      "median_period_s": 0.20000004700000318,
+      "rate_hz": 4.999998825000197,
+      "max_gap_s": 0.2000000480000006,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_rear_left": {
+      "count": 300,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.20000004800000326,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "cam_rear_right": {
+      "count": 299,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "fisheye_front": {
+      "count": 300,
+      "median_period_s": 0.2000000470000005,
+      "rate_hz": 4.999998825000263,
+      "max_gap_s": 0.20000004800000148,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "fisheye_rear": {
+      "count": 299,
+      "median_period_s": 0.20000004700000096,
+      "rate_hz": 4.999998825000252,
+      "max_gap_s": 0.20000004800000326,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "fisheye_left": {
+      "count": 300,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.20000004800000326,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "fisheye_right": {
+      "count": 299,
+      "median_period_s": 0.2000000470000005,
+      "rate_hz": 4.999998825000263,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_top": {
+      "count": 299,
+      "median_period_s": 0.20000004700000318,
+      "rate_hz": 4.999998825000197,
+      "max_gap_s": 0.20000004800000326,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_front": {
+      "count": 299,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_rear": {
+      "count": 300,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_left": {
+      "count": 300,
+      "median_period_s": 0.20000004700000318,
+      "rate_hz": 4.999998825000197,
+      "max_gap_s": 0.20000004800000326,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_right": {
+      "count": 299,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    },
+    "lidar_front_long": {
+      "count": 299,
+      "median_period_s": 0.2000000479999997,
+      "rate_hz": 4.999998800000295,
+      "max_gap_s": 0.2000000480000068,
+      "gap_threshold_factor": 3.0,
+      "large_gaps": 0
+    }
+  },
+  "fixed_ratio": 0.9499165275459098,
+  "rotation_excitation_eigenvalues": [
+    0.0004754984030093288,
+    0.0019961472829140973,
+    0.05400418005725231
+  ],
+  "excitation_windows": [
+    {
+      "start_s": 0.0,
+      "eigenvalues": [
+        1.7203988862477885e-06,
+        4.339061576516845e-05,
+        0.0003747415782466226
+      ]
+    },
+    {
+      "start_s": 5.0,
+      "eigenvalues": [
+        0.0002758592395262304,
+        0.000500739321735588,
+        0.004305529654529719
+      ]
+    },
+    {
+      "start_s": 10.0,
+      "eigenvalues": [
+        1.7128363145436003e-05,
+        0.00033758082041497085,
+        0.13378728969719844
+      ]
+    },
+    {
+      "start_s": 15.0,
+      "eigenvalues": [
+        0.0002701127499535306,
+        0.002864858818026844,
+        0.01407382435376919
+      ]
+    },
+    {
+      "start_s": 20.0,
+      "eigenvalues": [
+        0.00043825835125291474,
+        0.0005877567622758442,
+        0.12055473830443642
+      ]
+    },
+    {
+      "start_s": 25.0,
+      "eigenvalues": [
+        0.0003918566691694262,
+        0.0009085228601153051,
+        0.02115653532780605
+      ]
+    },
+    {
+      "start_s": 30.0,
+      "eigenvalues": [
+        0.0011084441532475426,
+        0.003938451959546821,
+        0.021169272542715896
+      ]
+    },
+    {
+      "start_s": 35.0,
+      "eigenvalues": [
+        8.854762954092692e-05,
+        0.001262473741841705,
+        0.06720801817330438
+      ]
+    },
+    {
+      "start_s": 40.0,
+      "eigenvalues": [
+        0.0001524690455249029,
+        0.0008638444807594678,
+        0.06747533335152778
+      ]
+    },
+    {
+      "start_s": 45.0,
+      "eigenvalues": [
+        0.00033668285426565825,
+        0.00399919055198247,
+        0.060969584465533945
+      ]
+    },
+    {
+      "start_s": 50.0,
+      "eigenvalues": [
+        0.00015116185714559904,
+        0.0001670806049975354,
+        0.14344170765637124
+      ]
+    },
+    {
+      "start_s": 55.0,
+      "eigenvalues": [
+        2.286778593328184e-06,
+        0.00040726508267329944,
+        0.004134118720390701
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,178 @@
+2026-11-30 20:36:21,284 INFO S0: reading acquisition-timestamped bag
+2026-11-30 20:36:26,382 INFO S0 read 18290 configured messages; acquisition time used throughout
+2026-11-30 20:36:26,424 INFO S0 60.00 s, RTK fixed 95.0%; 120 held-out GNSS epochs
+2026-11-30 20:36:26,430 INFO S1: KLT camera tracks and LiDAR sampling
+2026-11-30 20:36:37,495 INFO S1 cam_front_narrow: 893 tracks, 201 relative rotations; 60 images held out
+2026-11-30 20:36:37,496 WARNING S1 cam_front_narrow: 1 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:36:47,678 INFO S1 cam_front_wide: 920 tracks, 222 relative rotations; 60 images held out
+2026-11-30 20:36:56,336 INFO S1 cam_front_left: 820 tracks, 201 relative rotations; 60 images held out
+2026-11-30 20:36:56,337 WARNING S1 cam_front_left: 5 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:37:04,894 INFO S1 cam_front_right: 935 tracks, 199 relative rotations; 60 images held out
+2026-11-30 20:37:04,894 WARNING S1 cam_front_right: 5 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:37:12,351 INFO S1 cam_rear: 716 tracks, 222 relative rotations; 60 images held out
+2026-11-30 20:37:21,073 INFO S1 cam_rear_left: 1013 tracks, 220 relative rotations; 60 images held out
+2026-11-30 20:37:21,074 WARNING S1 cam_rear_left: 2 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:37:30,193 INFO S1 cam_rear_right: 1038 tracks, 221 relative rotations; 60 images held out
+2026-11-30 20:37:39,884 INFO S1 fisheye_front: 700 tracks, 218 relative rotations; 60 images held out
+2026-11-30 20:37:50,173 INFO S1 fisheye_rear: 634 tracks, 225 relative rotations; 60 images held out
+2026-11-30 20:38:01,902 INFO S1 fisheye_left: 993 tracks, 176 relative rotations; 60 images held out
+2026-11-30 20:38:14,532 INFO S1 fisheye_right: 945 tracks, 192 relative rotations; 60 images held out
+2026-11-30 20:38:20,088 INFO S1 lidar_top: 239 fitting scans, 60 held-out scans
+2026-11-30 20:38:21,413 INFO S1 lidar_front: 239 fitting scans, 60 held-out scans
+2026-11-30 20:38:22,733 INFO S1 lidar_rear: 240 fitting scans, 60 held-out scans
+2026-11-30 20:38:24,441 INFO S1 lidar_left: 240 fitting scans, 60 held-out scans
+2026-11-30 20:38:25,793 INFO S1 lidar_right: 239 fitting scans, 60 held-out scans
+2026-11-30 20:38:26,753 INFO S1 lidar_front_long: 239 fitting scans, 60 held-out scans
+2026-11-30 20:38:26,753 INFO S2: GNSS/IMU trajectory and motion/CAD initialization
+2026-11-30 20:38:27,967 INFO S2 trajectory: 810 knots, stationary gyro bias [ 0.00187 -0.00109  0.00149]; accel bias [-0.0021 -0.0242  0.0492]
+2026-11-30 20:38:29,351 INFO S5 LM 0 cost 38481.27 -> 15211.71, lambda 0.00033, 1.38 s
+2026-11-30 20:38:31,222 INFO S5 LM 1 cost 15211.71 -> 13905.45, lambda 0.00011, 1.87 s
+2026-11-30 20:38:33,177 INFO S5 LM 2 cost 13905.45 -> 12705.16, lambda 3.7e-05, 1.95 s
+2026-11-30 20:38:34,903 INFO S5 LM 3 cost 12705.16 -> 11619.96, lambda 1.2e-05, 1.73 s
+2026-11-30 20:38:37,144 INFO S5 LM 4 cost 11619.96 -> 10987.26, lambda 4.1e-06, 2.24 s
+2026-11-30 20:38:39,386 INFO S5 LM 5 cost 10987.26 -> 10693.70, lambda 1.4e-06, 2.24 s
+2026-11-30 20:38:41,775 INFO S5 LM 6 cost 10693.70 -> 10406.60, lambda 4.6e-07, 2.39 s
+2026-11-30 20:38:44,093 INFO S5 LM 7 cost 10406.60 -> 10061.58, lambda 1.5e-07, 2.32 s
+2026-11-30 20:38:46,151 INFO S5 LM 8 cost 10061.58 -> 9799.41, lambda 5.1e-08, 2.06 s
+2026-11-30 20:38:48,334 INFO S5 LM 9 cost 9799.41 -> 9605.04, lambda 1.7e-08, 2.18 s
+2026-11-30 20:38:50,584 INFO S5 LM 10 cost 9605.04 -> 9524.67, lambda 5.6e-09, 2.25 s
+2026-11-30 20:38:52,888 INFO S5 LM 11 cost 9524.67 -> 9516.41, lambda 1.9e-09, 2.30 s
+2026-11-30 20:38:53,076 INFO S2 cam_front_narrow: 201 motion pairs, median 0.245 deg, dt -12.42 ms
+2026-11-30 20:38:53,225 INFO S2 cam_front_wide: 222 motion pairs, median 0.397 deg, dt -18.30 ms
+2026-11-30 20:38:53,344 WARNING S2 cam_front_left: motion residual 0.623 deg too large; explicit CAD initialization used
+2026-11-30 20:38:53,508 WARNING S2 cam_front_right: motion residual 0.623 deg too large; explicit CAD initialization used
+2026-11-30 20:38:53,619 INFO S2 cam_rear: 222 motion pairs, median 0.376 deg, dt -10.08 ms
+2026-11-30 20:38:53,765 WARNING S2 cam_rear_left: motion residual 0.652 deg too large; explicit CAD initialization used
+2026-11-30 20:38:53,933 WARNING S2 cam_rear_right: motion residual 0.616 deg too large; explicit CAD initialization used
+2026-11-30 20:38:54,082 WARNING S2 fisheye_front: motion residual 0.748 deg too large; explicit CAD initialization used
+2026-11-30 20:38:54,224 WARNING S2 fisheye_rear: motion residual 0.620 deg too large; explicit CAD initialization used
+2026-11-30 20:38:54,375 WARNING S2 fisheye_left: motion residual 0.775 deg too large; explicit CAD initialization used
+2026-11-30 20:38:54,502 WARNING S2 fisheye_right: motion residual 0.838 deg too large; explicit CAD initialization used
+2026-11-30 20:38:57,512 INFO S2 lidar_top: 50 motion pairs, median 0.012 deg, dt 1.06 ms
+2026-11-30 20:38:59,308 INFO S2 lidar_front: 50 motion pairs, median 0.062 deg, dt 2.21 ms
+2026-11-30 20:39:01,372 INFO S2 lidar_rear: 50 motion pairs, median 0.043 deg, dt -5.94 ms
+2026-11-30 20:39:03,323 INFO S2 lidar_left: 50 motion pairs, median 0.105 deg, dt -0.29 ms
+2026-11-30 20:39:05,024 INFO S2 lidar_right: 50 motion pairs, median 0.111 deg, dt 6.45 ms
+2026-11-30 20:39:07,487 INFO S2 lidar_front_long: 50 motion pairs, median 0.051 deg, dt 0.25 ms
+2026-11-30 20:39:07,489 INFO S3-S5: triangulation, associations, whitening and sparse joint adjustment
+2026-11-30 20:39:08,361 INFO S3 cam_front_narrow: 120 triangulated landmarks, 2584 bearing/pixel observations
+2026-11-30 20:39:09,283 INFO S3 cam_front_wide: 120 triangulated landmarks, 2702 bearing/pixel observations
+2026-11-30 20:39:10,073 INFO S3 cam_front_left: 120 triangulated landmarks, 1830 bearing/pixel observations
+2026-11-30 20:39:11,078 INFO S3 cam_front_right: 120 triangulated landmarks, 1522 bearing/pixel observations
+2026-11-30 20:39:11,940 INFO S3 cam_rear: 120 triangulated landmarks, 4222 bearing/pixel observations
+2026-11-30 20:39:13,108 INFO S3 cam_rear_left: 120 triangulated landmarks, 2631 bearing/pixel observations
+2026-11-30 20:39:14,276 INFO S3 cam_rear_right: 120 triangulated landmarks, 2501 bearing/pixel observations
+2026-11-30 20:39:14,952 INFO S3 fisheye_front: 120 triangulated landmarks, 2528 bearing/pixel observations
+2026-11-30 20:39:15,728 INFO S3 fisheye_rear: 120 triangulated landmarks, 4464 bearing/pixel observations
+2026-11-30 20:39:17,218 INFO S3 fisheye_left: 120 triangulated landmarks, 2685 bearing/pixel observations
+2026-11-30 20:39:18,377 INFO S3 fisheye_right: 120 triangulated landmarks, 3083 bearing/pixel observations
+2026-11-30 20:39:18,381 INFO S5 stage A_rotation_time
+2026-11-30 20:39:20,915 INFO S3 map: 4479 planar cells from 210 disjoint map scans
+2026-11-30 20:39:21,558 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:22,074 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:22,630 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:23,157 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:23,694 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:24,206 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:26,072 INFO S5 LM 0 cost 89148.72 -> 74438.64, lambda 0.00033, 1.56 s
+2026-11-30 20:39:27,732 INFO S5 LM 1 cost 74438.64 -> 72049.65, lambda 0.00011, 1.66 s
+2026-11-30 20:39:29,329 INFO S5 LM 2 cost 72049.65 -> 71361.18, lambda 3.7e-05, 1.60 s
+2026-11-30 20:39:31,030 INFO S5 LM 3 cost 71361.18 -> 71113.32, lambda 1.2e-05, 1.70 s
+2026-11-30 20:39:32,606 INFO S5 LM 4 cost 71113.32 -> 71014.82, lambda 4.1e-06, 1.58 s
+2026-11-30 20:39:32,612 INFO S5 stage B_translation
+2026-11-30 20:39:34,746 INFO S3 map: 5689 planar cells from 210 disjoint map scans
+2026-11-30 20:39:35,394 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:35,998 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:36,607 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:37,187 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:37,838 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:38,484 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:40,527 INFO S5 LM 0 cost 62677.56 -> 60321.19, lambda 0.00033, 1.72 s
+2026-11-30 20:39:42,200 INFO S5 LM 1 cost 60321.19 -> 60226.01, lambda 0.00011, 1.67 s
+2026-11-30 20:39:43,932 INFO S5 LM 2 cost 60226.01 -> 60206.22, lambda 3.7e-05, 1.73 s
+2026-11-30 20:39:45,998 INFO S5 LM 3 cost 60206.22 -> 60197.65, lambda 1.2e-05, 2.07 s
+2026-11-30 20:39:47,974 INFO S5 LM 4 cost 60197.65 -> 60192.70, lambda 4.1e-06, 1.98 s
+2026-11-30 20:39:50,488 INFO S5 LM 5 cost 60192.70 -> 60189.34, lambda 1.4e-06, 2.51 s
+2026-11-30 20:39:50,499 INFO S5 stage C_joint
+2026-11-30 20:39:53,016 INFO S3 map: 6027 planar cells from 210 disjoint map scans
+2026-11-30 20:39:53,771 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:54,389 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:54,997 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:55,544 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:39:56,143 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:39:56,694 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:40:13,024 INFO S5 LM 0 cost 56351.53 -> 55235.87, lambda 0.00033, 15.99 s
+2026-11-30 20:40:29,505 INFO S5 LM 1 cost 55235.87 -> 55199.94, lambda 0.00011, 16.48 s
+2026-11-30 20:40:45,967 INFO S5 LM 2 cost 55199.94 -> 55162.96, lambda 3.7e-05, 16.46 s
+2026-11-30 20:41:02,823 INFO S5 LM 3 cost 55162.96 -> 55126.41, lambda 1.2e-05, 16.86 s
+2026-11-30 20:41:19,135 INFO S5 LM 4 cost 55126.41 -> 55110.57, lambda 4.1e-06, 16.31 s
+2026-11-30 20:41:36,747 INFO S5 LM 5 cost 55110.57 -> 55107.91, lambda 1.4e-06, 17.61 s
+2026-11-30 20:41:38,872 INFO S3 map: 6112 planar cells from 210 disjoint map scans
+2026-11-30 20:41:39,480 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:41:40,057 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:41:40,689 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:41:41,210 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:41:41,775 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:41:42,312 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:41:58,969 INFO S5 LM 0 cost 53957.93 -> 53460.00, lambda 0.00033, 16.31 s
+2026-11-30 20:42:15,972 INFO S5 LM 1 cost 53460.00 -> 53449.27, lambda 0.00011, 17.00 s
+2026-11-30 20:42:32,989 INFO S5 LM 2 cost 53449.27 -> 53438.58, lambda 3.7e-05, 17.02 s
+2026-11-30 20:42:49,779 INFO S5 LM 3 cost 53438.58 -> 53427.25, lambda 1.2e-05, 16.79 s
+2026-11-30 20:43:06,674 INFO S5 LM 4 cost 53427.25 -> 53422.02, lambda 4.1e-06, 16.89 s
+2026-11-30 20:43:26,023 INFO S5 LM 5 cost 53422.02 -> 53421.15, lambda 1.4e-06, 19.35 s
+2026-11-30 20:43:26,093 INFO S5 stage D_vce_final
+2026-11-30 20:43:28,935 INFO S3 map: 6123 planar cells from 210 disjoint map scans
+2026-11-30 20:43:29,748 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:43:30,530 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:43:31,382 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:43:32,321 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:43:33,580 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:43:34,274 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:43:53,712 INFO S4 approximate VCE updated 22 groups (fixed associations/IRLS weights)
+2026-11-30 20:44:09,835 INFO S5 LM 0 cost 79730.41 -> 78831.04, lambda 0.00033, 16.07 s
+2026-11-30 20:44:25,524 INFO S5 LM 1 cost 78831.04 -> 78778.32, lambda 0.00011, 15.69 s
+2026-11-30 20:44:42,785 INFO S5 LM 2 cost 78778.32 -> 78742.95, lambda 3.7e-05, 17.26 s
+2026-11-30 20:44:59,916 INFO S5 LM 3 cost 78742.95 -> 78723.63, lambda 1.2e-05, 17.13 s
+2026-11-30 20:44:59,975 INFO S5 posterior covariance and weak-direction analysis
+2026-11-30 20:45:18,643 INFO S6: held-out observation and pairwise validation
+2026-11-30 20:45:18,644 INFO S6 independent raw-observation prediction and cross-sensor diagnostics
+2026-11-30 20:45:20,789 INFO S1 cam_front_narrow: 227 tracks, 37 relative rotations; 0 images held out
+2026-11-30 20:45:20,789 WARNING S1 cam_front_narrow: 1 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:45:20,911 INFO S6 cam_front_narrow held-out reprojection: {'status': 'measured', 'count': 557, 'rmse': 4.021996142331891, 'median': 1.3451920475571468, 'p95': 8.22391951788427, 'triangulated_tracks': 89, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 61, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:23,445 INFO S1 cam_front_wide: 248 tracks, 54 relative rotations; 0 images held out
+2026-11-30 20:45:23,594 INFO S6 cam_front_wide held-out reprojection: {'status': 'measured', 'count': 1033, 'rmse': 4.348930220008432, 'median': 1.427382980393274, 'p95': 9.138147731667791, 'triangulated_tracks': 143, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 7, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:25,834 INFO S1 cam_front_left: 299 tracks, 53 relative rotations; 0 images held out
+2026-11-30 20:45:25,965 INFO S6 cam_front_left held-out reprojection: {'status': 'measured', 'count': 1024, 'rmse': 3.188944223169913, 'median': 0.8802729781016652, 'p95': 7.150214571162148, 'triangulated_tracks': 148, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 2, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:28,149 INFO S1 cam_front_right: 273 tracks, 47 relative rotations; 0 images held out
+2026-11-30 20:45:28,149 WARNING S1 cam_front_right: 1 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:45:28,273 INFO S6 cam_front_right held-out reprojection: {'status': 'measured', 'count': 861, 'rmse': 5.762084281273529, 'median': 0.8840726188878094, 'p95': 9.399182858077122, 'triangulated_tracks': 146, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 4, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:31,063 INFO S1 cam_rear: 242 tracks, 52 relative rotations; 0 images held out
+2026-11-30 20:45:31,230 INFO S6 cam_rear held-out reprojection: {'status': 'measured', 'count': 1466, 'rmse': 2.140332299830854, 'median': 1.3652296277219178, 'p95': 4.167557159051999, 'triangulated_tracks': 144, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 6, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:34,133 INFO S1 cam_rear_left: 308 tracks, 51 relative rotations; 0 images held out
+2026-11-30 20:45:34,284 INFO S6 cam_rear_left held-out reprojection: {'status': 'measured', 'count': 1279, 'rmse': 1.8616628527258736, 'median': 0.9501779174445973, 'p95': 3.5137583317037215, 'triangulated_tracks': 150, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 0, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:36,595 INFO S1 cam_rear_right: 247 tracks, 51 relative rotations; 0 images held out
+2026-11-30 20:45:36,595 WARNING S1 cam_rear_right: 1 ambiguous bearing pairs; KLT checks retained, not treated as geometric certification
+2026-11-30 20:45:36,726 INFO S6 cam_rear_right held-out reprojection: {'status': 'measured', 'count': 1137, 'rmse': 2.499550374295971, 'median': 1.079282588986424, 'p95': 4.7195529761190596, 'triangulated_tracks': 148, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 2, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:39,605 INFO S1 fisheye_front: 220 tracks, 54 relative rotations; 0 images held out
+2026-11-30 20:45:39,773 INFO S6 fisheye_front held-out reprojection: {'status': 'measured', 'count': 939, 'rmse': 5.190165785000516, 'median': 1.5634872588846584, 'p95': 11.26368376758186, 'triangulated_tracks': 139, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 11, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:42,591 INFO S1 fisheye_rear: 168 tracks, 53 relative rotations; 0 images held out
+2026-11-30 20:45:42,751 INFO S6 fisheye_rear held-out reprojection: {'status': 'measured', 'count': 1765, 'rmse': 3.682773514933359, 'median': 1.7920239254065053, 'p95': 7.107509785694349, 'triangulated_tracks': 148, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 2, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:45,819 INFO S1 fisheye_left: 239 tracks, 53 relative rotations; 0 images held out
+2026-11-30 20:45:45,954 INFO S6 fisheye_left held-out reprojection: {'status': 'measured', 'count': 1426, 'rmse': 6.449835236434233, 'median': 2.1457445511527373, 'p95': 9.339134266272977, 'triangulated_tracks': 146, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 4, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:48,994 INFO S1 fisheye_right: 246 tracks, 45 relative rotations; 0 images held out
+2026-11-30 20:45:49,129 INFO S6 fisheye_right held-out reprojection: {'status': 'measured', 'count': 1312, 'rmse': 5.845414160014959, 'median': 2.2949150694495, 'p95': 11.48560687066262, 'triangulated_tracks': 145, 'candidate_tracks': 150, 'rejected_depth_or_parallax_tracks': 5, 'note': 'New final-block tracks; first half determines depth, remaining pixels are predictions'}
+2026-11-30 20:45:49,438 INFO S6 lidar_top held-out map point-plane RMS 0.0406 m
+2026-11-30 20:45:49,721 INFO S6 lidar_front held-out map point-plane RMS 0.0306 m
+2026-11-30 20:45:49,993 INFO S6 lidar_rear held-out map point-plane RMS 0.0341 m
+2026-11-30 20:45:50,259 INFO S6 lidar_left held-out map point-plane RMS 0.0362 m
+2026-11-30 20:45:50,508 INFO S6 lidar_right held-out map point-plane RMS 0.0343 m
+2026-11-30 20:45:50,792 INFO S6 lidar_front_long held-out map point-plane RMS 0.0367 m
+2026-11-30 20:45:51,975 INFO S7: exporting candidates, uncertainty, validation and run metadata
+2026-11-30 20:45:54,201 INFO S3 lidar_top: 16320 disjoint fitting point/plane observations
+2026-11-30 20:45:54,702 INFO S3 lidar_front: 16320 disjoint fitting point/plane observations
+2026-11-30 20:45:55,225 INFO S3 lidar_rear: 16400 disjoint fitting point/plane observations
+2026-11-30 20:45:55,736 INFO S3 lidar_left: 16400 disjoint fitting point/plane observations
+2026-11-30 20:45:56,268 INFO S3 lidar_right: 16320 disjoint fitting point/plane observations
+2026-11-30 20:45:56,799 INFO S3 lidar_front_long: 16320 disjoint fitting point/plane observations
+2026-11-30 20:45:58,502 INFO COMPLETED: candidate parameters exported; production approval requires independent real-data validation
+2026-11-30 20:45:58,503 INFO Results: D:\codexEdit\mscalib\output\run_003

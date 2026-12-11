@@ -1,0 +1,188 @@
+{
+  "cam_front_narrow": {
+    "method": "motion_rotation_fit",
+    "relative_pairs": 201
+  },
+  "cam_front_wide": {
+    "method": "motion_rotation_fit",
+    "relative_pairs": 222
+  },
+  "cam_front_left": {
+    "method": "CAD_prior",
+    "relative_pairs": 201
+  },
+  "cam_front_right": {
+    "method": "CAD_prior",
+    "relative_pairs": 199
+  },
+  "cam_rear": {
+    "method": "motion_rotation_fit",
+    "relative_pairs": 222
+  },
+  "cam_rear_left": {
+    "method": "CAD_prior",
+    "relative_pairs": 220
+  },
+  "cam_rear_right": {
+    "method": "CAD_prior",
+    "relative_pairs": 221
+  },
+  "fisheye_front": {
+    "method": "CAD_prior",
+    "relative_pairs": 218
+  },
+  "fisheye_rear": {
+    "method": "CAD_prior",
+    "relative_pairs": 225
+  },
+  "fisheye_left": {
+    "method": "CAD_prior",
+    "relative_pairs": 176
+  },
+  "fisheye_right": {
+    "method": "CAD_prior",
+    "relative_pairs": 192
+  },
+  "lidar_top": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "lidar_front": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "lidar_rear": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "lidar_left": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "lidar_right": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "lidar_front_long": {
+    "method": "ICP_handeye",
+    "relative_pairs": 50
+  },
+  "kinematic_prefit": {
+    "time_offset_s": -0.024663973090633354,
+    "lever_m": [
+      -0.29385433480096734,
+      0.03955480451315078,
+      1.505364387326093
+    ],
+    "history": [
+      {
+        "iteration": 0,
+        "cost": 38481.26888798684,
+        "trial_cost": 15211.708342618624,
+        "accepted": true,
+        "damping": 0.0003333333333333333,
+        "duration_s": 1.379220200004056,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 1,
+        "cost": 15211.708342618624,
+        "trial_cost": 13905.449694247734,
+        "accepted": true,
+        "damping": 0.0001111111111111111,
+        "duration_s": 1.8710731000173837,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 2,
+        "cost": 13905.449694247734,
+        "trial_cost": 12705.16270851653,
+        "accepted": true,
+        "damping": 3.703703703703703e-05,
+        "duration_s": 1.9538718999829143,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 3,
+        "cost": 12705.16270851653,
+        "trial_cost": 11619.959643600823,
+        "accepted": true,
+        "damping": 1.2345679012345677e-05,
+        "duration_s": 1.7260617000283673,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 4,
+        "cost": 11619.959643600823,
+        "trial_cost": 10987.2649613833,
+        "accepted": true,
+        "damping": 4.115226337448558e-06,
+        "duration_s": 2.2398490000050515,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 5,
+        "cost": 10987.2649613833,
+        "trial_cost": 10693.697772837919,
+        "accepted": true,
+        "damping": 1.3717421124828526e-06,
+        "duration_s": 2.2424162999959663,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 6,
+        "cost": 10693.697772837919,
+        "trial_cost": 10406.59937185058,
+        "accepted": true,
+        "damping": 4.572473708276175e-07,
+        "duration_s": 2.38845119997859,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 7,
+        "cost": 10406.59937185058,
+        "trial_cost": 10061.575458714578,
+        "accepted": true,
+        "damping": 1.524157902758725e-07,
+        "duration_s": 2.317128899972886,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 8,
+        "cost": 10061.575458714578,
+        "trial_cost": 9799.406817059617,
+        "accepted": true,
+        "damping": 5.0805263425290834e-08,
+        "duration_s": 2.0572775999316946,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 9,
+        "cost": 9799.406817059617,
+        "trial_cost": 9605.037678707558,
+        "accepted": true,
+        "damping": 1.6935087808430278e-08,
+        "duration_s": 2.1832379000261426,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 10,
+        "cost": 9605.037678707558,
+        "trial_cost": 9524.667238934431,
+        "accepted": true,
+        "damping": 5.645029269476759e-09,
+        "duration_s": 2.2498657999094576,
+        "rejection_reason": ""
+      },
+      {
+        "iteration": 11,
+        "cost": 9524.667238934431,
+        "trial_cost": 9516.413636439825,
+        "accepted": true,
+        "damping": 1.8816764231589195e-09,
+        "duration_s": 2.3035457999212667,
+        "rejection_reason": ""
+      }
+    ]
+  }
+}

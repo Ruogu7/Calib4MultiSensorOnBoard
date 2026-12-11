@@ -1,0 +1,1532 @@
+{
+  "gnss_imu": {
+    "position_m": {
+      "status": "measured",
+      "count": 114,
+      "rmse": 0.020854941924922932,
+      "median": 0.017519482280629446,
+      "p95": 0.03579963832187529
+    },
+    "axis_rmse_m": [
+      0.010858787287043991,
+      0.010528421538812156,
+      0.014358540359232766
+    ],
+    "holdout_time_s": [
+      0.02541822414676507,
+      0.5254182241467651,
+      1.025418224146765,
+      1.525418224146765,
+      2.0254182241467653,
+      2.5254182241467653,
+      3.0254182241467653,
+      3.5254182241467653,
+      4.025418224146765,
+      4.525418224146765,
+      5.025418224146765,
+      5.525418224146765,
+      6.025418224146765,
+      6.525418224146765,
+      7.025418224146765,
+      7.525418224146765,
+      8.025418224146765,
+      8.525418224146765,
+      9.025418224146765,
+      9.525418224146765,
+      10.025418224146765,
+      10.525418224146765,
+      11.025418224146765,
+      11.525418224146765,
+      12.025418224146765,
+      12.525418224146765,
+      13.025418224146765,
+      13.525418224146765,
+      14.025418224146765,
+      14.525418224146765,
+      15.025418224146765,
+      15.525418224146765,
+      16.025418224146765,
+      16.525418224146765,
+      17.025418224146765,
+      17.525418224146765,
+      18.025418224146765,
+      18.525418224146765,
+      19.025418224146765,
+      19.525418224146765,
+      20.025418224146765,
+      20.525418224146765,
+      21.025418224146765,
+      21.525418224146765,
+      22.025418224146765,
+      22.525418224146765,
+      23.025418224146765,
+      23.525418224146765,
+      24.025418224146765,
+      24.525418224146765,
+      25.025418224146765,
+      25.525418224146765,
+      26.025418224146765,
+      26.525418224146765,
+      27.025418224146765,
+      27.525418224146765,
+      28.025418224146765,
+      28.525418224146765,
+      29.025418224146765,
+      29.525418224146765,
+      30.025418224146765,
+      30.525418224146765,
+      31.025418224146765,
+      31.525418224146765,
+      32.02541822414677,
+      32.52541822414677,
+      33.02541822414677,
+      33.52541822414677,
+      34.02541822414677,
+      34.52541822414677,
+      35.02541822414677,
+      35.52541822414677,
+      36.02541822414677,
+      36.52541822414677,
+      37.02541822414677,
+      37.52541822414677,
+      38.02541822414677,
+      38.52541822414677,
+      39.02541822414677,
+      39.52541822414677,
+      40.02541822414677,
+      43.52541822414677,
+      44.02541822414677,
+      44.52541822414677,
+      45.02541822414677,
+      45.52541822414677,
+      46.02541822414677,
+      46.52541822414677,
+      47.02541822414677,
+      47.52541822414677,
+      48.02541822414677,
+      48.52541822414677,
+      49.02541822414677,
+      49.52541822414677,
+      50.02541822414677,
+      50.52541822414677,
+      51.02541822414677,
+      51.52541822414677,
+      52.02541822414677,
+      52.52541822414677,
+      53.02541822414677,
+      53.52541822414677,
+      54.02541822414677,
+      54.52541822414677,
+      55.02541822414677,
+      55.52541822414677,
+      56.02541822414677,
+      56.52541822414677,
+      57.02541822414677,
+      57.52541822414677,
+      58.02541822414677,
+      58.52541822414677,
+      59.02541822414677,
+      59.52541822414677
+    ],
+    "residual_m": [
+      [
+        -0.008162962450986189,
+        -0.0023766275575831733,
+        0.001909674006932427
+      ],
+      [
+        0.005907461955186037,
+        -0.0010666246876822113,
+        -0.006554765126660781
+      ],
+      [
+        -0.006695932268844706,
+        0.005974645566857012,
+        -0.036819782302521545
+      ],
+      [
+        0.011433920351712316,
+        0.007758884599289096,
+        0.00767442524430386
+      ],
+      [
+        0.001322059521353617,
+        -0.0067608758185752115,
+        0.016634362376750034
+      ],
+      [
+        -0.008575358270621388,
+        -0.01658572254107473,
+        0.0012676183717370444
+      ],
+      [
+        -0.009461608130446088,
+        -0.0039078650573872295,
+        0.007866627305902003
+      ],
+      [
+        -0.008574642245442299,
+        0.005480021349363665,
+        -0.001734085918521762
+      ],
+      [
+        -0.0031252139298370007,
+        0.00705245856343368,
+        -0.0030176418893055057
+      ],
+      [
+        -0.025899563542247872,
+        -0.008511494942596223,
+        0.007886537461510856
+      ],
+      [
+        -0.024529236148259415,
+        -0.0021399028705413508,
+        0.018934189284377154
+      ],
+      [
+        0.004870053714526534,
+        -0.02062581896179937,
+        -0.013316577781551181
+      ],
+      [
+        -0.01093501200169733,
+        0.010509123092630924,
+        0.00098555216312202
+      ],
+      [
+        0.008073103410499272,
+        0.007758634060799835,
+        0.013580665684508664
+      ],
+      [
+        0.01808525314147502,
+        -0.002654119479650909,
+        -0.0009815876761920849
+      ],
+      [
+        -0.0026469074840420603,
+        -0.008629129234112836,
+        0.0021052320219738015
+      ],
+      [
+        0.011969461729961495,
+        0.013219279306234528,
+        0.003468200053237971
+      ],
+      [
+        -0.009300898483267872,
+        0.00800042888262249,
+        0.003546194962385986
+      ],
+      [
+        -0.007013540119150008,
+        0.020160935568939845,
+        -0.01382066292860654
+      ],
+      [
+        -0.006256609652844247,
+        0.019368379008451064,
+        0.0048171851992732505
+      ],
+      [
+        -0.009907351582697288,
+        0.011418552923284184,
+        -0.0021741150937108844
+      ],
+      [
+        0.0007022497003248418,
+        0.00879937080911386,
+        -0.01744480397174267
+      ],
+      [
+        0.005171144397102978,
+        -0.005938563830875099,
+        0.03684506992720929
+      ],
+      [
+        0.0016185539263204873,
+        0.015071568582031514,
+        -0.0042775558003996525
+      ],
+      [
+        -0.003550140104820798,
+        -0.0019921457267306764,
+        -0.007513409662085637
+      ],
+      [
+        -0.002495870695696567,
+        -0.006382699961806182,
+        0.007307816138737175
+      ],
+      [
+        -0.00832989414743679,
+        0.000677657581412916,
+        -0.018756813109528536
+      ],
+      [
+        -0.005318420126577905,
+        0.0034686749256849225,
+        0.002318177370670636
+      ],
+      [
+        -0.008029116375304568,
+        -0.004822931527050045,
+        -0.007273363444283554
+      ],
+      [
+        -0.004897071595792113,
+        0.0029990419466265905,
+        -0.013524772379839883
+      ],
+      [
+        0.012879225031689145,
+        -0.002105254752571284,
+        0.012758027023049531
+      ],
+      [
+        -0.0012503470638591807,
+        -0.0039026746082981845,
+        0.001554636016652242
+      ],
+      [
+        0.006750254961964686,
+        0.0008256751220123704,
+        0.004328874089229115
+      ],
+      [
+        -0.017927903275676726,
+        -0.001827702292782618,
+        -0.006141855561746564
+      ],
+      [
+        0.008551824444069211,
+        0.019860138522048487,
+        -0.011428998109193742
+      ],
+      [
+        -0.008302991298513973,
+        0.0035128226465559464,
+        -0.01875699733305173
+      ],
+      [
+        -0.015528236069947354,
+        0.0002260095516746219,
+        -0.0066509111744092655
+      ],
+      [
+        -0.005121969245202251,
+        0.01720688134662396,
+        0.008971667504900034
+      ],
+      [
+        -0.0021009702004590736,
+        -0.003032511410509642,
+        -0.003081957149635989
+      ],
+      [
+        0.009074135632182845,
+        -0.0010536152724327508,
+        -0.015321194798610254
+      ],
+      [
+        -0.010047706522918531,
+        0.0044430800242523105,
+        -0.00834764782723649
+      ],
+      [
+        -0.004208859147304622,
+        0.0035897535944684478,
+        0.0013171343546218473
+      ],
+      [
+        -0.000760183354209687,
+        0.020562300207792816,
+        0.026985865128706103
+      ],
+      [
+        0.000576619578865234,
+        0.009105520442574289,
+        -0.00619609705462261
+      ],
+      [
+        -0.02153523096948362,
+        -0.01902116274807497,
+        0.0003890891188372157
+      ],
+      [
+        -0.017813426634816665,
+        -0.009582434668665485,
+        0.029366110030815528
+      ],
+      [
+        -0.01888072918082173,
+        -0.011068723858564056,
+        0.0053208878092453615
+      ],
+      [
+        -0.014389560041877303,
+        0.002796226457455475,
+        0.045935353714919004
+      ],
+      [
+        0.010859471547163935,
+        -0.009337359407467716,
+        0.0017615641725048188
+      ],
+      [
+        -0.0036405764937370577,
+        0.0021287522193347286,
+        -0.002726172581505114
+      ],
+      [
+        -0.0006078891967291611,
+        0.00507750028446452,
+        0.010686487363028078
+      ],
+      [
+        0.02666033910315946,
+        0.008161198765350264,
+        0.01347760776344214
+      ],
+      [
+        0.00024890572673541556,
+        -0.012104974457749051,
+        -0.0017205983730023983
+      ],
+      [
+        0.015590843328197934,
+        0.0019209563667743623,
+        -0.0282376090290763
+      ],
+      [
+        -0.005971719360758243,
+        0.00578827835240503,
+        0.019283772426114683
+      ],
+      [
+        0.009985603619568906,
+        -0.006781325201423272,
+        -0.0024440597753036548
+      ],
+      [
+        -0.0013704687516167269,
+        0.005954310986545863,
+        0.015262164405664906
+      ],
+      [
+        -0.00795317793190975,
+        -0.0023704103547856903,
+        -0.012804745929402905
+      ],
+      [
+        0.015164668372122492,
+        -0.004063360959165152,
+        0.022336155276386487
+      ],
+      [
+        -0.02412589929079445,
+        0.026200197093089628,
+        -0.023974190928231782
+      ],
+      [
+        -0.02195097635627974,
+        0.017552502829403238,
+        -0.0209379500386679
+      ],
+      [
+        0.01135154164532537,
+        0.00042978047787300966,
+        0.006498576942133655
+      ],
+      [
+        -0.0068221598112927495,
+        0.021785742752996384,
+        0.017838301471541813
+      ],
+      [
+        -0.006502583079793567,
+        -0.0035809999349964983,
+        -0.011104172973297514
+      ],
+      [
+        -9.202693181009636e-05,
+        0.004392597609012228,
+        -0.018741906459657467
+      ],
+      [
+        0.001123037366198787,
+        -0.004107568766244185,
+        -0.007043219900142547
+      ],
+      [
+        0.0010914218912034812,
+        0.011076645493389492,
+        0.002925575392385934
+      ],
+      [
+        0.001994688212391793,
+        0.005419842608120007,
+        -0.012616265888713403
+      ],
+      [
+        0.01882305630735459,
+        0.0008603948860468336,
+        -0.0010582991239580061
+      ],
+      [
+        0.02056792264497176,
+        0.009239319063624407,
+        -0.005068388733282806
+      ],
+      [
+        0.003366757953756405,
+        0.018829746041333806,
+        -0.025220477084714487
+      ],
+      [
+        0.011017911754009901,
+        -0.007523965855966708,
+        0.010377742828088184
+      ],
+      [
+        0.008849409262438712,
+        0.006125414466040979,
+        0.01629871210654389
+      ],
+      [
+        6.919478633449216e-05,
+        0.0002570914725907869,
+        -0.01660758475122949
+      ],
+      [
+        0.02233800985089829,
+        0.019506759220703884,
+        -0.009699366635110446
+      ],
+      [
+        0.008128459244943542,
+        -0.0014850174919729398,
+        -0.01607000503214124
+      ],
+      [
+        -0.0025867377836163996,
+        0.013293573904263667,
+        0.018378701928293148
+      ],
+      [
+        -0.004491313099634908,
+        -0.012949499095228134,
+        -0.008006047911013451
+      ],
+      [
+        0.010162897271271731,
+        -0.007855869939604077,
+        -0.02800566901564326
+      ],
+      [
+        -0.006454323291364972,
+        0.008505366498653189,
+        0.02016444402862071
+      ],
+      [
+        0.01746153309366605,
+        -0.0018700125407775658,
+        -0.012367195988950298
+      ],
+      [
+        -0.0069656525025152405,
+        0.0027908871168449423,
+        0.002680280941371623
+      ],
+      [
+        0.0003178840762529944,
+        -0.002539776640439584,
+        0.01687188243024476
+      ],
+      [
+        -0.0018652478419767249,
+        0.008289167380389983,
+        -0.012580552102456951
+      ],
+      [
+        0.0018440979810918634,
+        -0.0013304131575608835,
+        -0.005055744171059513
+      ],
+      [
+        -0.0015552495297299629,
+        0.0076709486602943855,
+        0.013652458535209378
+      ],
+      [
+        0.022800174074603774,
+        0.0039329438976452025,
+        -0.0024092084058244985
+      ],
+      [
+        -0.00864020273576216,
+        0.00296461085217814,
+        -0.021792084302277772
+      ],
+      [
+        0.003542734571226447,
+        -0.0022738885218096527,
+        -0.017426299812227344
+      ],
+      [
+        -0.012934944283529148,
+        0.0056540310953892,
+        0.0063920782188142955
+      ],
+      [
+        -0.0029778959086854684,
+        -0.01003259873672846,
+        0.0011824033764163697
+      ],
+      [
+        -0.006061870390169588,
+        -0.014282036292927458,
+        -0.014714092122913651
+      ],
+      [
+        0.005937479235939236,
+        0.012220404289802644,
+        0.002351239012393069
+      ],
+      [
+        -0.011984689497666068,
+        0.0081647106646896,
+        0.0028396390834858317
+      ],
+      [
+        0.0018702825491629937,
+        0.0006608047892591173,
+        0.006900495048640157
+      ],
+      [
+        0.0019154348237293561,
+        -0.001839995814514328,
+        0.007189205870827733
+      ],
+      [
+        -0.012072384831782301,
+        -0.013243890038440842,
+        -0.010232655124541041
+      ],
+      [
+        -0.00589542245705843,
+        -0.02697166679713847,
+        -0.025800536894925945
+      ],
+      [
+        -0.006092040012703137,
+        0.004320610481367115,
+        -0.015380056511654232
+      ],
+      [
+        -0.005618769081081609,
+        -0.0016521755688740924,
+        -0.01802441879025863
+      ],
+      [
+        -0.013516870951434612,
+        -0.008904948701800919,
+        0.01614158202999991
+      ],
+      [
+        0.0011716800893566415,
+        -0.0017699048633099679,
+        -0.015124075164534446
+      ],
+      [
+        0.00568334324535158,
+        -0.0030593713056124017,
+        -0.010092662587110253
+      ],
+      [
+        -0.020341604809601677,
+        0.016415992822798486,
+        0.01703816648139725
+      ],
+      [
+        -0.007610739896222185,
+        0.0027762172592549206,
+        -0.004941920530395858
+      ],
+      [
+        0.02136946306018217,
+        0.020272143061216497,
+        -0.005200631063328534
+      ],
+      [
+        0.00595561459789451,
+        0.0009625162296007517,
+        0.009772681545055586
+      ],
+      [
+        0.0016541791600275246,
+        0.010825668827084911,
+        0.009518496678025627
+      ],
+      [
+        0.007792395269291319,
+        -0.00833336218704872,
+        0.002322843332769435
+      ],
+      [
+        -0.010324727523368438,
+        -0.016147919145346634,
+        -0.029973032228266312
+      ],
+      [
+        0.015651912010469005,
+        0.011321105492719141,
+        -0.0015758534252733741
+      ],
+      [
+        0.0035751119923475017,
+        -0.03587267231993252,
+        -0.0009249795754387898
+      ],
+      [
+        0.011759969312038265,
+        -0.005675135346219662,
+        -0.011557161724981849
+      ],
+      [
+        0.007901133842693753,
+        -0.007333563719129188,
+        0.014022895097609102
+      ]
+    ],
+    "note": "Every fifth RTK epoch and matching velocity withheld; not an independent route/scene test"
+  },
+  "camera_reprojection_px": {
+    "cam_front_narrow": {
+      "status": "measured",
+      "count": 557,
+      "rmse": 4.021996142331891,
+      "median": 1.3451920475571468,
+      "p95": 8.22391951788427,
+      "triangulated_tracks": 89,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 61,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_front_wide": {
+      "status": "measured",
+      "count": 1033,
+      "rmse": 4.348930220008432,
+      "median": 1.427382980393274,
+      "p95": 9.138147731667791,
+      "triangulated_tracks": 143,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 7,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_front_left": {
+      "status": "measured",
+      "count": 1024,
+      "rmse": 3.188944223169913,
+      "median": 0.8802729781016652,
+      "p95": 7.150214571162148,
+      "triangulated_tracks": 148,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 2,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_front_right": {
+      "status": "measured",
+      "count": 861,
+      "rmse": 5.762084281273529,
+      "median": 0.8840726188878094,
+      "p95": 9.399182858077122,
+      "triangulated_tracks": 146,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 4,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_rear": {
+      "status": "measured",
+      "count": 1466,
+      "rmse": 2.140332299830854,
+      "median": 1.3652296277219178,
+      "p95": 4.167557159051999,
+      "triangulated_tracks": 144,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 6,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_rear_left": {
+      "status": "measured",
+      "count": 1279,
+      "rmse": 1.8616628527258736,
+      "median": 0.9501779174445973,
+      "p95": 3.5137583317037215,
+      "triangulated_tracks": 150,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 0,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "cam_rear_right": {
+      "status": "measured",
+      "count": 1137,
+      "rmse": 2.499550374295971,
+      "median": 1.079282588986424,
+      "p95": 4.7195529761190596,
+      "triangulated_tracks": 148,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 2,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "fisheye_front": {
+      "status": "measured",
+      "count": 939,
+      "rmse": 5.190165785000516,
+      "median": 1.5634872588846584,
+      "p95": 11.26368376758186,
+      "triangulated_tracks": 139,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 11,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "fisheye_rear": {
+      "status": "measured",
+      "count": 1765,
+      "rmse": 3.682773514933359,
+      "median": 1.7920239254065053,
+      "p95": 7.107509785694349,
+      "triangulated_tracks": 148,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 2,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "fisheye_left": {
+      "status": "measured",
+      "count": 1426,
+      "rmse": 6.449835236434233,
+      "median": 2.1457445511527373,
+      "p95": 9.339134266272977,
+      "triangulated_tracks": 146,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 4,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    },
+    "fisheye_right": {
+      "status": "measured",
+      "count": 1312,
+      "rmse": 5.845414160014959,
+      "median": 2.2949150694495,
+      "p95": 11.48560687066262,
+      "triangulated_tracks": 145,
+      "candidate_tracks": 150,
+      "rejected_depth_or_parallax_tracks": 5,
+      "note": "New final-block tracks; first half determines depth, remaining pixels are predictions"
+    }
+  },
+  "camera_lidar": {
+    "cam_front_narrow": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 46,
+        "rmse": 0.26705783434913627,
+        "median": 0.13052943489485208,
+        "p95": 0.6455974978323749
+      },
+      "matched_fraction": 0.5168539325842697,
+      "candidates": 89,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_front_wide": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 70,
+        "rmse": 0.3388601018437434,
+        "median": 0.25530430931310416,
+        "p95": 0.5951784495123035
+      },
+      "matched_fraction": 0.48951048951048953,
+      "candidates": 143,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_front_left": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 94,
+        "rmse": 0.28192232500822306,
+        "median": 0.12563671560229958,
+        "p95": 0.6665841754287423
+      },
+      "matched_fraction": 0.6351351351351351,
+      "candidates": 148,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_front_right": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 99,
+        "rmse": 0.30760127293239026,
+        "median": 0.11595958521590664,
+        "p95": 0.7095573261348802
+      },
+      "matched_fraction": 0.678082191780822,
+      "candidates": 146,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_rear": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 69,
+        "rmse": 0.4282634076362933,
+        "median": 0.3773367913816855,
+        "p95": 0.7532719330357056
+      },
+      "matched_fraction": 0.4791666666666667,
+      "candidates": 144,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_rear_left": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 94,
+        "rmse": 0.2556641808862578,
+        "median": 0.13988911687805666,
+        "p95": 0.5411842590210217
+      },
+      "matched_fraction": 0.6266666666666667,
+      "candidates": 150,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "cam_rear_right": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 115,
+        "rmse": 0.23666063833356796,
+        "median": 0.11333264678201763,
+        "p95": 0.5201206454491655
+      },
+      "matched_fraction": 0.777027027027027,
+      "candidates": 148,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "fisheye_front": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 56,
+        "rmse": 0.41450136120371694,
+        "median": 0.21149537063954085,
+        "p95": 0.7410942714026397
+      },
+      "matched_fraction": 0.4028776978417266,
+      "candidates": 139,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "fisheye_rear": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 50,
+        "rmse": 0.34670216471405635,
+        "median": 0.20897895156094426,
+        "p95": 0.6672766614837617
+      },
+      "matched_fraction": 0.33783783783783783,
+      "candidates": 148,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "fisheye_left": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 57,
+        "rmse": 0.3624081793779601,
+        "median": 0.20232205379030116,
+        "p95": 0.7578057545134819
+      },
+      "matched_fraction": 0.3904109589041096,
+      "candidates": 146,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    },
+    "fisheye_right": {
+      "landmark_to_plane_m": {
+        "status": "measured",
+        "count": 70,
+        "rmse": 0.30431697987975875,
+        "median": 0.2361124467789169,
+        "p95": 0.545671559671028
+      },
+      "matched_fraction": 0.4827586206896552,
+      "candidates": 145,
+      "association_gate_m": 0.8,
+      "note": "Association-conditioned cross-modal diagnostic; not a ground-truth pose error"
+    }
+  },
+  "lidar_imu_map_m": {
+    "lidar_top": {
+      "status": "measured",
+      "count": 23004,
+      "rmse": 0.04055927963254355,
+      "median": 0.0031471164046193104,
+      "p95": 0.023143974997934233,
+      "unit": "m",
+      "matched_fraction": 0.7668,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    },
+    "lidar_front": {
+      "status": "measured",
+      "count": 26551,
+      "rmse": 0.030600008657158027,
+      "median": 0.0025272115879464902,
+      "p95": 0.019330917282279515,
+      "unit": "m",
+      "matched_fraction": 0.8850333333333333,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    },
+    "lidar_rear": {
+      "status": "measured",
+      "count": 24374,
+      "rmse": 0.03409753640124185,
+      "median": 0.0027835896643431854,
+      "p95": 0.02135462096902238,
+      "unit": "m",
+      "matched_fraction": 0.8124666666666667,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    },
+    "lidar_left": {
+      "status": "measured",
+      "count": 25408,
+      "rmse": 0.03622540025360347,
+      "median": 0.002663074575177322,
+      "p95": 0.020087482176595995,
+      "unit": "m",
+      "matched_fraction": 0.8469333333333333,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    },
+    "lidar_right": {
+      "status": "measured",
+      "count": 25492,
+      "rmse": 0.03428364237879658,
+      "median": 0.00242391884167701,
+      "p95": 0.019270607870075084,
+      "unit": "m",
+      "matched_fraction": 0.8497333333333333,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    },
+    "lidar_front_long": {
+      "status": "measured",
+      "count": 24755,
+      "rmse": 0.036677949734422434,
+      "median": 0.0027436051709184683,
+      "p95": 0.019768196255011465,
+      "unit": "m",
+      "matched_fraction": 0.8251666666666667,
+      "association_gate_m": 0.5,
+      "heldout_scans": 60
+    }
+  },
+  "lidar_lidar": {
+    "lidar_top__lidar_front": {
+      "status": "measured",
+      "count": 1048,
+      "rmse": 0.05390652158919951,
+      "median": 0.008926947035920703,
+      "p95": 0.041209891082033615
+    },
+    "lidar_top__lidar_rear": {
+      "status": "measured",
+      "count": 1094,
+      "rmse": 0.05577745998826143,
+      "median": 0.010834681067523434,
+      "p95": 0.04022544836197983
+    },
+    "lidar_top__lidar_left": {
+      "status": "measured",
+      "count": 1463,
+      "rmse": 0.057063304204139985,
+      "median": 0.012096382415347863,
+      "p95": 0.06516014155889703
+    },
+    "lidar_top__lidar_right": {
+      "status": "measured",
+      "count": 1398,
+      "rmse": 0.06704708519572526,
+      "median": 0.011767492856410737,
+      "p95": 0.07894098191649826
+    },
+    "lidar_top__lidar_front_long": {
+      "status": "measured",
+      "count": 930,
+      "rmse": 0.05461639473151522,
+      "median": 0.010017008528559473,
+      "p95": 0.042023360349624686
+    },
+    "lidar_front__lidar_rear": {
+      "status": "no_data",
+      "count": 0,
+      "rmse": null,
+      "median": null,
+      "p95": null
+    },
+    "lidar_front__lidar_left": {
+      "status": "measured",
+      "count": 1077,
+      "rmse": 0.057564868045215475,
+      "median": 0.011574137792699937,
+      "p95": 0.05390222848273988
+    },
+    "lidar_front__lidar_right": {
+      "status": "measured",
+      "count": 1140,
+      "rmse": 0.04133507098045777,
+      "median": 0.01023819356132201,
+      "p95": 0.040739203692777365
+    },
+    "lidar_front__lidar_front_long": {
+      "status": "measured",
+      "count": 2043,
+      "rmse": 0.05374922225322682,
+      "median": 0.00966262874909504,
+      "p95": 0.04174358692612822
+    },
+    "lidar_rear__lidar_left": {
+      "status": "measured",
+      "count": 1047,
+      "rmse": 0.04574904526395521,
+      "median": 0.009072267297789078,
+      "p95": 0.05198038012044938
+    },
+    "lidar_rear__lidar_right": {
+      "status": "measured",
+      "count": 1065,
+      "rmse": 0.03795187126238326,
+      "median": 0.00968508148709417,
+      "p95": 0.051095163169549256
+    },
+    "lidar_rear__lidar_front_long": {
+      "status": "no_data",
+      "count": 0,
+      "rmse": null,
+      "median": null,
+      "p95": null
+    },
+    "lidar_left__lidar_right": {
+      "status": "no_data",
+      "count": 0,
+      "rmse": null,
+      "median": null,
+      "p95": null
+    },
+    "lidar_left__lidar_front_long": {
+      "status": "measured",
+      "count": 658,
+      "rmse": 0.06856080057948385,
+      "median": 0.012899024900112622,
+      "p95": 0.048805014879376246
+    },
+    "lidar_right__lidar_front_long": {
+      "status": "measured",
+      "count": 738,
+      "rmse": 0.03575548613133614,
+      "median": 0.01037529033276249,
+      "p95": 0.03933055484652842
+    }
+  },
+  "camera_camera": {
+    "cam_front_narrow__cam_front_wide": {
+      "status": "insufficient_feature_overlap",
+      "matches": 5
+    },
+    "cam_front_narrow__cam_front_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_narrow__cam_front_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_narrow__cam_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_narrow__cam_rear_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_narrow__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_narrow__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_narrow__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_narrow__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_narrow__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_wide__cam_front_left": {
+      "status": "measured",
+      "count": 27,
+      "rmse": 0.0035509241301365977,
+      "median": 0.002114244102361918,
+      "p95": 0.007242994653119003,
+      "unit": "bearing_sampson_proxy"
+    },
+    "cam_front_wide__cam_front_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 13
+    },
+    "cam_front_wide__cam_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 4
+    },
+    "cam_front_wide__cam_rear_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_wide__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_wide__fisheye_front": {
+      "status": "measured",
+      "count": 14,
+      "rmse": 0.0204907401176343,
+      "median": 0.002615446341284187,
+      "p95": 0.03186415628937874,
+      "unit": "bearing_sampson_proxy"
+    },
+    "cam_front_wide__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_wide__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_wide__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_left__cam_front_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_left__cam_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_left__cam_rear_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_front_left__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_left__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 5
+    },
+    "cam_front_left__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_left__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 7
+    },
+    "cam_front_left__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_right__cam_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 4
+    },
+    "cam_front_right__cam_rear_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_right__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 2
+    },
+    "cam_front_right__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_front_right__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_right__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_front_right__fisheye_right": {
+      "status": "measured",
+      "count": 14,
+      "rmse": 0.0243468576510595,
+      "median": 0.009996001909497648,
+      "p95": 0.038586193605195655,
+      "unit": "bearing_sampson_proxy"
+    },
+    "cam_rear__cam_rear_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 6
+    },
+    "cam_rear__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_rear__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_rear__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 4
+    },
+    "cam_rear__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_rear__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_rear_left__cam_rear_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_rear_left__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 2
+    },
+    "cam_rear_left__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "cam_rear_left__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 0
+    },
+    "cam_rear_left__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 2
+    },
+    "cam_rear_right__fisheye_front": {
+      "status": "insufficient_feature_overlap",
+      "matches": 2
+    },
+    "cam_rear_right__fisheye_rear": {
+      "status": "measured",
+      "count": 11,
+      "rmse": 0.05636916364113032,
+      "median": 0.01632825594031313,
+      "p95": 0.1012814378067902,
+      "unit": "bearing_sampson_proxy"
+    },
+    "cam_rear_right__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 1
+    },
+    "cam_rear_right__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 7
+    },
+    "fisheye_front__fisheye_rear": {
+      "status": "insufficient_feature_overlap",
+      "matches": 11
+    },
+    "fisheye_front__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 5
+    },
+    "fisheye_front__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 4
+    },
+    "fisheye_rear__fisheye_left": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    },
+    "fisheye_rear__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 9
+    },
+    "fisheye_left__fisheye_right": {
+      "status": "insufficient_feature_overlap",
+      "matches": 3
+    }
+  },
+  "imu_outage": {
+    "duration_s": 4.9999999999999964,
+    "position_error_m": {
+      "status": "measured",
+      "count": 10,
+      "rmse": 0.019526623355690442,
+      "median": 0.015470292136187058,
+      "p95": 0.03223240364371479
+    },
+    "note": "No GNSS updates during propagation; initial state/calibration learned from this recording. Not an independent navigation performance certification."
+  },
+  "fitting_residual_diagnostics": {
+    "imu_gyro": {
+      "count": 18000,
+      "whitened_rmse": 0.4724552407750425,
+      "fraction_abs_over_3_29": 0.0,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "imu_accel": {
+      "count": 18000,
+      "whitened_rmse": 0.826489967054433,
+      "fraction_abs_over_3_29": 0.010944444444444444,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "gnss_position": {
+      "count": 1437,
+      "whitened_rmse": 1.0100048736242195,
+      "fraction_abs_over_3_29": 0.0013917884481558804,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "gnss_velocity": {
+      "count": 1437,
+      "whitened_rmse": 0.9879922058026964,
+      "fraction_abs_over_3_29": 0.0006958942240779402,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_front_narrow": {
+      "count": 5168,
+      "whitened_rmse": 1.2682390008088809,
+      "fraction_abs_over_3_29": 0.033862229102167185,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_front_wide": {
+      "count": 5404,
+      "whitened_rmse": 1.6989309253746783,
+      "fraction_abs_over_3_29": 0.050333086602516654,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_front_left": {
+      "count": 3660,
+      "whitened_rmse": 1.1358164500690089,
+      "fraction_abs_over_3_29": 0.027868852459016394,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_front_right": {
+      "count": 3044,
+      "whitened_rmse": 1.3804789077125537,
+      "fraction_abs_over_3_29": 0.03482260183968462,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_rear": {
+      "count": 8444,
+      "whitened_rmse": 2.0834356704831167,
+      "fraction_abs_over_3_29": 0.0994789199431549,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_rear_left": {
+      "count": 5262,
+      "whitened_rmse": 1.351774808201847,
+      "fraction_abs_over_3_29": 0.03135689851767389,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "cam_rear_right": {
+      "count": 5002,
+      "whitened_rmse": 1.329512065224665,
+      "fraction_abs_over_3_29": 0.03258696521391444,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "fisheye_front": {
+      "count": 5056,
+      "whitened_rmse": 1.6187940613878293,
+      "fraction_abs_over_3_29": 0.061708860759493674,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "fisheye_rear": {
+      "count": 8928,
+      "whitened_rmse": 1.87727312485937,
+      "fraction_abs_over_3_29": 0.07650089605734767,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "fisheye_left": {
+      "count": 5370,
+      "whitened_rmse": 1.7973904227256166,
+      "fraction_abs_over_3_29": 0.07430167597765364,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "fisheye_right": {
+      "count": 6166,
+      "whitened_rmse": 1.9792846955430203,
+      "fraction_abs_over_3_29": 0.08465780084333442,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "camera_lidar_planes": {
+      "count": 584,
+      "whitened_rmse": 1.6664967669199529,
+      "fraction_abs_over_3_29": 0.05821917808219178,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_top": {
+      "count": 16320,
+      "whitened_rmse": 0.9888918168108116,
+      "fraction_abs_over_3_29": 0.011519607843137256,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_front": {
+      "count": 16320,
+      "whitened_rmse": 0.8352207411882164,
+      "fraction_abs_over_3_29": 0.008394607843137255,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_rear": {
+      "count": 16400,
+      "whitened_rmse": 0.8666098124000003,
+      "fraction_abs_over_3_29": 0.008902439024390243,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_left": {
+      "count": 16400,
+      "whitened_rmse": 0.9099716865193027,
+      "fraction_abs_over_3_29": 0.009634146341463415,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_right": {
+      "count": 16320,
+      "whitened_rmse": 0.956716996104323,
+      "fraction_abs_over_3_29": 0.011274509803921568,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    },
+    "lidar_front_long": {
+      "count": 16320,
+      "whitened_rmse": 0.9404129144906719,
+      "fraction_abs_over_3_29": 0.010845588235294117,
+      "note": "Whitened residual diagnostic, not a strict Baarda w-test"
+    }
+  },
+  "scope": "single-recording reference validation; no real-data precision certified"
+}

@@ -1,0 +1,155 @@
+{
+  "data": {
+    "time_window": [
+      null,
+      null
+    ],
+    "imu_decimation": 2,
+    "camera_keyframe_interval": 0.2,
+    "max_features": 80,
+    "min_feature_distance": 18,
+    "min_track_keyframes": 4,
+    "lidar_voxel": 0.4,
+    "lidar_keyframe_interval": 0.2
+  },
+  "quality": {
+    "max_gap_factor": 3.0,
+    "rtk_fixed_status": [
+      2
+    ],
+    "rtk_float_status": [
+      1
+    ],
+    "float_inflation": 10.0,
+    "min_rtk_fixed_ratio": 0.6,
+    "blur_laplacian_min": 30.0,
+    "excitation_window": 5.0,
+    "min_rotation_excitation": 0.0001,
+    "static_gyro_max": 0.02,
+    "static_acc_std_max": 0.08
+  },
+  "spline": {
+    "knot_interval": 0.075,
+    "margin": 0.25
+  },
+  "init": {
+    "time_offset_search": 0.15,
+    "lidar_icp_max_iter": 15,
+    "accept_handeye_median_deg": 0.5,
+    "accept_prior_sigma_factor": 3.0,
+    "kinematic_prefit_iterations": 12
+  },
+  "noise": {
+    "pixel_sigma": 0.8,
+    "lidar_sigma": 0.03,
+    "camera_lidar_sigma": 0.06,
+    "imu_model_inflation": 2.0,
+    "gnss_sigma_floor_h": 0.01,
+    "gnss_sigma_floor_v": 0.015
+  },
+  "association": {
+    "plane_voxel": 1.0,
+    "plane_min_points": 12,
+    "plane_max_thickness_ratio": 0.1224744871391589,
+    "plane_gate": 0.4,
+    "lidar_points_per_scan": 80,
+    "landmark_max_reproj_px": 6.0,
+    "landmark_min_parallax_deg": 1.0,
+    "landmark_max_depth": 70.0,
+    "landmarks_per_camera": 120,
+    "camera_lidar_gate": 0.25
+  },
+  "robust": {
+    "camera": [
+      "cauchy",
+      2.0
+    ],
+    "lidar": [
+      "cauchy",
+      2.0
+    ],
+    "gnss": [
+      "huber",
+      2.8
+    ],
+    "camera_lidar": [
+      "huber",
+      1.96
+    ],
+    "imu": [
+      "none",
+      0.0
+    ]
+  },
+  "solver": {
+    "stages": [
+      {
+        "name": "A_rotation_time",
+        "free": [
+          "ext_rot",
+          "ext_dt",
+          "landmarks",
+          "planes"
+        ],
+        "outer": 1,
+        "lm": 5
+      },
+      {
+        "name": "B_translation",
+        "free": [
+          "ext_rot",
+          "ext_dt",
+          "ext_pos",
+          "gnss",
+          "landmarks",
+          "planes"
+        ],
+        "outer": 1,
+        "lm": 6
+      },
+      {
+        "name": "C_joint",
+        "free": [
+          "all"
+        ],
+        "outer": 2,
+        "lm": 6
+      },
+      {
+        "name": "D_vce_final",
+        "free": [
+          "all"
+        ],
+        "outer": 1,
+        "lm": 4,
+        "vce": true
+      }
+    ],
+    "convergence_rot_deg": 0.01,
+    "convergence_pos_m": 0.001,
+    "convergence_dt_s": 0.0001,
+    "initial_lambda": 0.001,
+    "vce_probes": 3,
+    "vce_min_redundancy": 50,
+    "vce_clamp": [
+      0.25,
+      4.0
+    ]
+  },
+  "nhc": {
+    "enabled": false
+  },
+  "validation": {
+    "gnss_holdout_every": 5,
+    "targets": {
+      "rot_deg": 0.1,
+      "pos_m": 0.02,
+      "dt_s": 0.001,
+      "lever_m": 0.03
+    },
+    "w_test_threshold": 3.29
+  },
+  "output": {
+    "write_figures": true
+  }
+}

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mscalib"
+version = "0.1.0"
+description = "Targetless multi-sensor (IMU/GNSS/camera/fisheye/LiDAR) joint calibration by least-squares adjustment"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.12",
+    "opencv-python-headless>=4.8",
+    "rosbags>=0.10",
+    "pyyaml>=6.0",
+    "matplotlib>=3.7",
+    "python-docx>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+mscalib-calibrate = "mscalib.cli:main"
+mscalib-report = "mscalib.output.word_report:main"
+
+[tool.setuptools.packages.find]
+include = ["mscalib*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

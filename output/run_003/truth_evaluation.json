@@ -1,0 +1,151 @@
+{
+  "scope": "synthetic ground truth only; not a real-data accuracy result",
+  "thresholds": {
+    "rotation_deg": 0.1,
+    "translation_m": 0.02,
+    "time_ms": 1.0
+  },
+  "all_external_sensors_meet_example_thresholds": false,
+  "sensors": {
+    "cam_front_narrow": {
+      "rotation_error_deg": 0.06736937229278202,
+      "translation_error_m": 0.08142836899349665,
+      "time_error_ms": -1.1491986193552413,
+      "candidate_status": "weak",
+      "local_conditional_nees": 54.207808055848716,
+      "meets_example_thresholds": false
+    },
+    "cam_front_wide": {
+      "rotation_error_deg": 0.20020984187582846,
+      "translation_error_m": 0.07974551525365914,
+      "time_error_ms": 4.84638993135765,
+      "candidate_status": "weak",
+      "local_conditional_nees": 116.48446413418984,
+      "meets_example_thresholds": false
+    },
+    "cam_front_left": {
+      "rotation_error_deg": 0.1752449328058012,
+      "translation_error_m": 0.06105949996123216,
+      "time_error_ms": 0.7429111712539578,
+      "candidate_status": "weak",
+      "local_conditional_nees": 32.09777672142696,
+      "meets_example_thresholds": false
+    },
+    "cam_front_right": {
+      "rotation_error_deg": 0.4220259715542381,
+      "translation_error_m": 0.0685602203113201,
+      "time_error_ms": -0.8313058560590787,
+      "candidate_status": "weak",
+      "local_conditional_nees": 167.5190944347757,
+      "meets_example_thresholds": false
+    },
+    "cam_rear": {
+      "rotation_error_deg": 0.4001348104300164,
+      "translation_error_m": 0.23799396783744495,
+      "time_error_ms": -7.135951044324223,
+      "candidate_status": "weak",
+      "local_conditional_nees": 440.3183123117722,
+      "meets_example_thresholds": false
+    },
+    "cam_rear_left": {
+      "rotation_error_deg": 0.7703142215831598,
+      "translation_error_m": 0.0933471942532084,
+      "time_error_ms": 1.3799188466088776,
+      "candidate_status": "weak",
+      "local_conditional_nees": 548.2109087680999,
+      "meets_example_thresholds": false
+    },
+    "cam_rear_right": {
+      "rotation_error_deg": 0.9796267655085009,
+      "translation_error_m": 0.08234376405054303,
+      "time_error_ms": 5.252663481453637,
+      "candidate_status": "weak",
+      "local_conditional_nees": 334.98187723899224,
+      "meets_example_thresholds": false
+    },
+    "fisheye_front": {
+      "rotation_error_deg": 0.3473934572029829,
+      "translation_error_m": 0.13766041286928624,
+      "time_error_ms": 1.2362033827220016,
+      "candidate_status": "weak",
+      "local_conditional_nees": 65.08678400987166,
+      "meets_example_thresholds": false
+    },
+    "fisheye_rear": {
+      "rotation_error_deg": 1.644943598657345,
+      "translation_error_m": 0.0845103121400678,
+      "time_error_ms": -11.426685420407736,
+      "candidate_status": "weak",
+      "local_conditional_nees": 2561.804080908779,
+      "meets_example_thresholds": false
+    },
+    "fisheye_left": {
+      "rotation_error_deg": 1.15022666014961,
+      "translation_error_m": 0.10495630203593664,
+      "time_error_ms": 12.748737768116882,
+      "candidate_status": "weak",
+      "local_conditional_nees": 644.4838296029807,
+      "meets_example_thresholds": false
+    },
+    "fisheye_right": {
+      "rotation_error_deg": 1.2964588026705905,
+      "translation_error_m": 0.026711612680384317,
+      "time_error_ms": 1.2712414093672304,
+      "candidate_status": "weak",
+      "local_conditional_nees": 601.0570228688839,
+      "meets_example_thresholds": false
+    },
+    "lidar_top": {
+      "rotation_error_deg": 0.0258621030481493,
+      "translation_error_m": 0.014020243534863874,
+      "time_error_ms": -0.011034791841688617,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 42.95844817812317,
+      "meets_example_thresholds": true
+    },
+    "lidar_front": {
+      "rotation_error_deg": 0.03510033327778678,
+      "translation_error_m": 0.01571987742337168,
+      "time_error_ms": -0.28064152929454295,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 144.74994864290326,
+      "meets_example_thresholds": true
+    },
+    "lidar_rear": {
+      "rotation_error_deg": 0.03214493123193006,
+      "translation_error_m": 0.007142369205819807,
+      "time_error_ms": 0.040668696766665846,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 51.222000998465475,
+      "meets_example_thresholds": true
+    },
+    "lidar_left": {
+      "rotation_error_deg": 0.0858535624183126,
+      "translation_error_m": 0.008641047736551404,
+      "time_error_ms": -0.0008351573732518283,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 406.5041684297732,
+      "meets_example_thresholds": true
+    },
+    "lidar_right": {
+      "rotation_error_deg": 0.057960906462008466,
+      "translation_error_m": 0.01052560610023081,
+      "time_error_ms": 0.22705047201478307,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 198.7862907001871,
+      "meets_example_thresholds": true
+    },
+    "lidar_front_long": {
+      "rotation_error_deg": 0.023834162564155107,
+      "translation_error_m": 0.01969395576821476,
+      "time_error_ms": -0.11109021309645356,
+      "candidate_status": "candidate",
+      "local_conditional_nees": 120.71918725807681,
+      "meets_example_thresholds": true
+    },
+    "gnss": {
+      "lever_error_m": 0.010193086523760983,
+      "time_error_ms": 0.41827214676506963
+    }
+  }
+}

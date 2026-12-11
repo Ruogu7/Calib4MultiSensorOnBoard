@@ -1,0 +1,435 @@
+{
+  "history": [
+    {
+      "iteration": 0,
+      "cost": 89148.72403573582,
+      "trial_cost": 74438.64170346849,
+      "accepted": true,
+      "damping": 0.0003333333333333333,
+      "duration_s": 1.561736400006339,
+      "rejection_reason": "",
+      "stage": "A_rotation_time",
+      "outer": 0
+    },
+    {
+      "iteration": 1,
+      "cost": 74438.64170346849,
+      "trial_cost": 72049.64704737016,
+      "accepted": true,
+      "damping": 0.0001111111111111111,
+      "duration_s": 1.660029700025916,
+      "rejection_reason": "",
+      "stage": "A_rotation_time",
+      "outer": 0
+    },
+    {
+      "iteration": 2,
+      "cost": 72049.64704737016,
+      "trial_cost": 71361.1844688427,
+      "accepted": true,
+      "damping": 3.703703703703703e-05,
+      "duration_s": 1.5968284000409767,
+      "rejection_reason": "",
+      "stage": "A_rotation_time",
+      "outer": 0
+    },
+    {
+      "iteration": 3,
+      "cost": 71361.1844688427,
+      "trial_cost": 71113.3170307263,
+      "accepted": true,
+      "damping": 1.2345679012345677e-05,
+      "duration_s": 1.700509799993597,
+      "rejection_reason": "",
+      "stage": "A_rotation_time",
+      "outer": 0
+    },
+    {
+      "iteration": 4,
+      "cost": 71113.3170307263,
+      "trial_cost": 71014.82012037106,
+      "accepted": true,
+      "damping": 4.115226337448558e-06,
+      "duration_s": 1.575675299973227,
+      "rejection_reason": "",
+      "stage": "A_rotation_time",
+      "outer": 0
+    },
+    {
+      "iteration": 0,
+      "cost": 62677.563709792135,
+      "trial_cost": 60321.190297825015,
+      "accepted": true,
+      "damping": 0.0003333333333333333,
+      "duration_s": 1.7244316999567673,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 1,
+      "cost": 60321.190297825015,
+      "trial_cost": 60226.005662140466,
+      "accepted": true,
+      "damping": 0.0001111111111111111,
+      "duration_s": 1.67193650000263,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 2,
+      "cost": 60226.005662140466,
+      "trial_cost": 60206.221042333156,
+      "accepted": true,
+      "damping": 3.703703703703703e-05,
+      "duration_s": 1.731939599965699,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 3,
+      "cost": 60206.221042333156,
+      "trial_cost": 60197.64807432407,
+      "accepted": true,
+      "damping": 1.2345679012345677e-05,
+      "duration_s": 2.0654332999838516,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 4,
+      "cost": 60197.64807432407,
+      "trial_cost": 60192.70212151263,
+      "accepted": true,
+      "damping": 4.115226337448558e-06,
+      "duration_s": 1.976302700000815,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 5,
+      "cost": 60192.70212151263,
+      "trial_cost": 60189.33514426105,
+      "accepted": true,
+      "damping": 1.3717421124828526e-06,
+      "duration_s": 2.5130142000271007,
+      "rejection_reason": "",
+      "stage": "B_translation",
+      "outer": 0
+    },
+    {
+      "iteration": 0,
+      "cost": 56351.53402263956,
+      "trial_cost": 55235.865013378294,
+      "accepted": true,
+      "damping": 0.0003333333333333333,
+      "duration_s": 15.994302500039339,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 1,
+      "cost": 55235.865013378294,
+      "trial_cost": 55199.93627910298,
+      "accepted": true,
+      "damping": 0.0001111111111111111,
+      "duration_s": 16.480861200019717,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 2,
+      "cost": 55199.93627910298,
+      "trial_cost": 55162.96335632876,
+      "accepted": true,
+      "damping": 3.703703703703703e-05,
+      "duration_s": 16.46122020005714,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 3,
+      "cost": 55162.96335632876,
+      "trial_cost": 55126.410125643066,
+      "accepted": true,
+      "damping": 1.2345679012345677e-05,
+      "duration_s": 16.85602209996432,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 4,
+      "cost": 55126.410125643066,
+      "trial_cost": 55110.5675864748,
+      "accepted": true,
+      "damping": 4.115226337448558e-06,
+      "duration_s": 16.31184380000923,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 5,
+      "cost": 55110.5675864748,
+      "trial_cost": 55107.90664805029,
+      "accepted": true,
+      "damping": 1.3717421124828526e-06,
+      "duration_s": 17.611932300031185,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 0
+    },
+    {
+      "iteration": 0,
+      "cost": 53957.93314364266,
+      "trial_cost": 53459.99791689931,
+      "accepted": true,
+      "damping": 0.0003333333333333333,
+      "duration_s": 16.306512500043027,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 1,
+      "cost": 53459.99791689931,
+      "trial_cost": 53449.270736395025,
+      "accepted": true,
+      "damping": 0.0001111111111111111,
+      "duration_s": 17.002641100087203,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 2,
+      "cost": 53449.270736395025,
+      "trial_cost": 53438.57869042243,
+      "accepted": true,
+      "damping": 3.703703703703703e-05,
+      "duration_s": 17.017069000052288,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 3,
+      "cost": 53438.57869042243,
+      "trial_cost": 53427.2512686629,
+      "accepted": true,
+      "damping": 1.2345679012345677e-05,
+      "duration_s": 16.789070899947546,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 4,
+      "cost": 53427.2512686629,
+      "trial_cost": 53422.01906802846,
+      "accepted": true,
+      "damping": 4.115226337448558e-06,
+      "duration_s": 16.894436300033703,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 5,
+      "cost": 53422.01906802846,
+      "trial_cost": 53421.1452533693,
+      "accepted": true,
+      "damping": 1.3717421124828526e-06,
+      "duration_s": 19.347621700027958,
+      "rejection_reason": "",
+      "stage": "C_joint",
+      "outer": 1
+    },
+    {
+      "iteration": 0,
+      "cost": 79730.40507142065,
+      "trial_cost": 78831.0372026749,
+      "accepted": true,
+      "damping": 0.0003333333333333333,
+      "duration_s": 16.07234159996733,
+      "rejection_reason": "",
+      "stage": "D_vce_final",
+      "outer": 0
+    },
+    {
+      "iteration": 1,
+      "cost": 78831.0372026749,
+      "trial_cost": 78778.3151504912,
+      "accepted": true,
+      "damping": 0.0001111111111111111,
+      "duration_s": 15.68807209993247,
+      "rejection_reason": "",
+      "stage": "D_vce_final",
+      "outer": 0
+    },
+    {
+      "iteration": 2,
+      "cost": 78778.3151504912,
+      "trial_cost": 78742.94994070768,
+      "accepted": true,
+      "damping": 3.703703703703703e-05,
+      "duration_s": 17.260986100067385,
+      "rejection_reason": "",
+      "stage": "D_vce_final",
+      "outer": 0
+    },
+    {
+      "iteration": 3,
+      "cost": 78742.94994070768,
+      "trial_cost": 78723.6346609661,
+      "accepted": true,
+      "damping": 1.2345679012345677e-05,
+      "duration_s": 17.13071990001481,
+      "rejection_reason": "",
+      "stage": "D_vce_final",
+      "outer": 0
+    }
+  ],
+  "variance_components": {
+    "imu_gyro": {
+      "status": "robust_approximation",
+      "variance": 0.25641927497999223,
+      "redundancy": 15755.190082037183,
+      "probes": 3
+    },
+    "imu_accel": {
+      "status": "robust_approximation",
+      "variance": 0.7882057831568813,
+      "redundancy": 15602.007677571613,
+      "probes": 3
+    },
+    "gnss_position": {
+      "status": "robust_approximation",
+      "variance": 0.9898263015413906,
+      "redundancy": 1423.1787793353928,
+      "probes": 3
+    },
+    "gnss_velocity": {
+      "status": "robust_approximation",
+      "variance": 0.9643946382606152,
+      "redundancy": 1433.7500193198155,
+      "probes": 3
+    },
+    "cam_front_narrow": {
+      "status": "robust_approximation",
+      "variance": 0.47754967226383527,
+      "redundancy": 4813.6091148071955,
+      "probes": 3
+    },
+    "cam_front_wide": {
+      "status": "robust_approximation",
+      "variance": 0.6389539687179574,
+      "redundancy": 5052.146131667861,
+      "probes": 3
+    },
+    "cam_front_left": {
+      "status": "robust_approximation",
+      "variance": 0.414516482342785,
+      "redundancy": 3333.100132950537,
+      "probes": 3
+    },
+    "cam_front_right": {
+      "status": "robust_approximation",
+      "variance": 0.4996784926653047,
+      "redundancy": 2719.7250296472457,
+      "probes": 3
+    },
+    "cam_rear": {
+      "status": "robust_approximation",
+      "variance": 0.8909386842903219,
+      "redundancy": 8075.601632357681,
+      "probes": 3
+    },
+    "cam_rear_left": {
+      "status": "robust_approximation",
+      "variance": 0.54311351229639,
+      "redundancy": 4927.329711082757,
+      "probes": 3
+    },
+    "cam_rear_right": {
+      "status": "robust_approximation",
+      "variance": 0.5211135037294249,
+      "redundancy": 4649.517378538395,
+      "probes": 3
+    },
+    "fisheye_front": {
+      "status": "robust_approximation",
+      "variance": 0.668567340922881,
+      "redundancy": 4701.616122664036,
+      "probes": 3
+    },
+    "fisheye_rear": {
+      "status": "robust_approximation",
+      "variance": 0.7953656073981934,
+      "redundancy": 8564.166880317107,
+      "probes": 3
+    },
+    "fisheye_left": {
+      "status": "robust_approximation",
+      "variance": 0.7554336961135276,
+      "redundancy": 5033.1076792438835,
+      "probes": 3
+    },
+    "fisheye_right": {
+      "status": "robust_approximation",
+      "variance": 0.8752007497189163,
+      "redundancy": 5814.081300345066,
+      "probes": 3
+    },
+    "camera_lidar_planes": {
+      "status": "robust_approximation",
+      "variance": 2.162174204872522,
+      "redundancy": 323.9848414176984,
+      "probes": 3
+    },
+    "lidar_top": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16276.559999422581,
+      "probes": 3
+    },
+    "lidar_front": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16277.716781534378,
+      "probes": 3
+    },
+    "lidar_rear": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16351.741802849963,
+      "probes": 3
+    },
+    "lidar_left": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16359.382362315278,
+      "probes": 3
+    },
+    "lidar_right": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16280.173923683871,
+      "probes": 3
+    },
+    "lidar_front_long": {
+      "status": "robust_approximation",
+      "variance": 0.25,
+      "redundancy": 16259.971548313366,
+      "probes": 3
+    }
+  }
+}
