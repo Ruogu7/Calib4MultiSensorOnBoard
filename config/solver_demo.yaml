@@ -1,0 +1,30 @@
+# Demonstration settings; finer knots reduce discretization bias on suspension motion.
+# More outer/LM iterations can be configured for a separate accuracy study.
+association:
+  landmarks_per_camera: 120
+  lidar_points_per_scan: 80
+  plane_max_thickness_ratio: 0.1224744871391589
+spline:
+  knot_interval: 0.075
+robust:
+  camera: [cauchy, 2.0]
+solver:
+  stages:
+    - name: A_rotation_time
+      free: [ext_rot, ext_dt, landmarks, planes]
+      outer: 1
+      lm: 5
+    - name: B_translation
+      free: [ext_rot, ext_dt, ext_pos, gnss, landmarks, planes]
+      outer: 1
+      lm: 6
+    - name: C_joint
+      free: [all]
+      outer: 2
+      lm: 6
+    - name: D_vce_final
+      free: [all]
+      outer: 1
+      lm: 4
+      vce: true
+  vce_probes: 3
